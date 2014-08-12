@@ -1,5 +1,4 @@
 # ¡Bienvenidos a la wiki de Recursos Linguísticos Abiertos del Español!
-***
 ## Sobre el proyecto
 Las expectativas iniciales para el proyecto son muy amplias pero en este momento se concentran en el desarrollo del mejor corrector ortográfico abierto posible para la lengua española.
 
@@ -10,7 +9,7 @@ En la actualidad nos apoyamos en la tecnología [Hunspell](http://hunspell.sourc
 ## Cómo usar los diccionarios correctores
 Afortunadamente la mayoría de nuestros usuarios no necesita realizar ninguna acción particular. Nuestro corrector ortográfico está disponible en las distribuciones oficiales de OpenOffice, LibreOffice, Mozilla Firefox y de todas las distribuciones Linux más populares. 
 
-Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](../Generar-diccionario-corrector)
+Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](wiki/Generar-diccionario-corrector)
 
 ## Cómo colaborar
 ### Informar de palabras faltantes u otros errores
@@ -32,4 +31,4 @@ El último paso al que puedes llegar tú por ti mismo es descargar una copia del
 ### Colaborar directamente en el repositorio de GitHub
 Si tu implicación es frecuente y nos proporcionas parches válidos, podemos decidir darte acceso directo al repositorio de GitHub para que colabores y puedas no sólo aportar tus sugerencias, sino implementar las de otros colaboradores que no tengan acceso al repositorio. 
 
-Los diccionarios basados en Hunspell poseen una organización interna que deberías conocer si deseas colaborar directamente en el repositorio del proyecto. Se sugiere la lectura del artículo [Sobre Hunspell](../Sobre-Hunspell).
+Los diccionarios basados en Hunspell poseen una organización interna que deberías conocer si deseas colaborar directamente en el repositorio del proyecto. Se sugiere la lectura del artículo [Sobre Hunspell](wiki/Sobre-Hunspell).
