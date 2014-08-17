@@ -9,7 +9,7 @@ En la actualidad nos apoyamos en la tecnología [Hunspell](http://hunspell.sourc
 ## Cómo usar los diccionarios correctores
 Afortunadamente la mayoría de nuestros usuarios no necesita realizar ninguna acción particular. Nuestro corrector ortográfico está disponible en las distribuciones oficiales de OpenOffice, LibreOffice, Mozilla Firefox y de todas las distribuciones Linux más populares. 
 
-Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](wiki/Generar-diccionario-corrector)
+Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](wiki/Generar-diccionario-corrector).
 
 ## Cómo colaborar
 ### Informar de palabras faltantes u otros errores
@@ -20,10 +20,22 @@ Para informarnos de las palabras que faltan, tienes que poseer una cuenta en Git
 ### Sugerir la categoría de la palabra que falta
 Si has creado el registro, puedes ir un paso más allá y decirnos la categoría de la palabra (nombre, adjetivo, verbo, etc.), si está admitida por la RAE y si es específica de alguna variante idiomática.
 
-Puedes examinar la estructura del proyecto para entender cómo distribuimos las palabras por categorías, oficialidad y variante idiomática.
-Examinar los afijos y sugerir los que deben aplicarse a cada palabra
+Puedes examinar la [estructura del proyecto](wiki/Estructura-de-archivos-en-el-proyecto-RLA-ES) para entender cómo distribuimos las palabras por categorías, oficialidad y variante idiomática.
 
-El siguiente paso de implicación en el proyecto es proporcionar la entrada concreta que debe añadirse o modificarse en el fichero correspondiente del proyecto, incluyendo los afijos aplicables. Añadiremos más información en este apartado más adelante.
+### Examinar los afijos y sugerir los que deben aplicarse a cada palabra
+El siguiente paso de implicación en el proyecto es proporcionar la entrada concreta que debe añadirse o modificarse en el fichero correspondiente del proyecto, incluyendo los afijos aplicables. En los registros ya solucionados pueden encontrarse ejemplos de cómo indicar los cambios que se deberían realizar.
+
+Un ejemplo (en un registro de Forja en RedIRIS, próximamente lo cambiaremos a uno de Github) es el [registro 682](https://forja.rediris.es/tracker/index.php?func=detail&aid=682&group_id=341&atid=1240). Para cada palabra, deberías seguir estos pasos:
+
+1. Identificar si la palabra se considera válida por el [diccionario de la RAE](http://lema.rae.es/drae/) o no.
+1. Mirar si el término puede ser derivado de otro. Por ejemplo, _actualización_ es un nombre, pero puede derivarse del verbo _actualizar_.
+1. Buscar el término, una vez elegido éste, entre todos los archivos que componen el diccionario (ver más abajo Estructura de archivos), teniendo en cuenta los criterios de guardado indicados al principio. En Linux, desde el directorio palabras, se puede usar grep para ver si existe la palabra:
+
+`grep -E palabranueva *.txt`
+
+`grep -E ^des *.txt ' Busca las palabras que comienzan por des`
+
+1. Buscar los afijos que le corresponden en el archivo afijos.txt. Los prefijos comienzan por PFX y, por convención en RLA-ES, se usan letras minúsculas para identificarlos. Los sufijos comienzan por SFX y, por convención en RLA-ES, se usan letras mayúsculas para identificarlos. Por ejemplo, para añadir el plural de una palabra se usa el prefijo S, para permitir el cambio de género (niño, niña) se usa el prefijo G. La lista de prefijos y sufijos es muy amplia. En caso de duda, es preferible quedarse corto (que una palabra válida quede marcada como errónea) a pasarse (que una palabra errónea sea considerada válida).
 
 ### Proporcionar un parche para el repositorio GitHub
 El último paso al que puedes llegar tú por ti mismo es descargar una copia del repositorio git de manera anónima (acción denominada comúnmente _clonar_) y adjuntar parches en el registro que abras con las palabras que haya que añadir o modificar.
