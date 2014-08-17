@@ -43,4 +43,4 @@ El último paso al que puedes llegar tú por ti mismo es descargar una copia del
 ### Colaborar directamente en el repositorio de GitHub
 Si tu implicación es frecuente y nos proporcionas parches válidos, podemos decidir darte acceso directo al repositorio de GitHub para que colabores y puedas no sólo aportar tus sugerencias, sino implementar las de otros colaboradores que no tengan acceso al repositorio. 
 
-Los diccionarios basados en Hunspell poseen una organización interna que deberías conocer si deseas colaborar directamente en el repositorio del proyecto. Se sugiere la lectura del artículo [Sobre Hunspell](wiki/Sobre-Hunspell).
+Los diccionarios basados en Hunspell poseen una organización interna que deberías conocer si deseas colaborar directamente en el repositorio del proyecto. Se sugiere la lectura del artículo [Sobre Hunspell](../wiki/Sobre-Hunspell).
