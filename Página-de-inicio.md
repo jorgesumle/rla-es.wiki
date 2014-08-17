@@ -9,7 +9,7 @@ En la actualidad nos apoyamos en la tecnología [Hunspell](http://hunspell.sourc
 ## Cómo usar los diccionarios correctores
 Afortunadamente la mayoría de nuestros usuarios no necesita realizar ninguna acción particular. Nuestro corrector ortográfico está disponible en las distribuciones oficiales de OpenOffice, LibreOffice, Mozilla Firefox y de todas las distribuciones Linux más populares. 
 
-Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](wiki/Generar-diccionario-corrector).
+Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](../Generar-diccionario-corrector).
 
 ## Cómo colaborar
 ### Informar de palabras faltantes u otros errores
@@ -20,7 +20,7 @@ Para informarnos de las palabras que faltan, tienes que poseer una cuenta en Git
 ### Sugerir la categoría de la palabra que falta
 Si has creado el registro, puedes ir un paso más allá y decirnos la categoría de la palabra (nombre, adjetivo, verbo, etc.), si está admitida por la RAE y si es específica de alguna variante idiomática.
 
-Puedes examinar la [estructura del proyecto](wiki/Estructura-de-archivos-en-el-proyecto-RLA-ES) para entender cómo distribuimos las palabras por categorías, oficialidad y variante idiomática.
+Puedes examinar la [estructura del proyecto](../Estructura-de-archivos-en-el-proyecto-RLA-ES) para entender cómo distribuimos las palabras por categorías, oficialidad y variante idiomática.
 
 ### Examinar los afijos y sugerir los que deben aplicarse a cada palabra
 El siguiente paso de implicación en el proyecto es proporcionar la entrada concreta que debe añadirse o modificarse en el fichero correspondiente del proyecto, incluyendo los afijos aplicables. En los registros ya solucionados pueden encontrarse ejemplos de cómo indicar los cambios que se deberían realizar.
