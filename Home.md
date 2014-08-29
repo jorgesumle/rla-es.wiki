@@ -4,10 +4,10 @@ Las expectativas iniciales para el proyecto son muy amplias pero en este momento
 
 Nuestro diccionario corrector recoge amplias colecciones de palabras, con la aspiración de cubrir los dialectos hispanos más importantes sin tener que renunciar a su unidad y generalidad.
 
-En la actualidad nos apoyamos en la tecnología [Hunspell](http://hunspell.sourceforge.net/), que a su vez es la usada por las herramientas software más populares como OpenOffice, LibreOffice, Mozilla Firefox, Mozilla Thunderbird, entre otros.
+En la actualidad nos apoyamos en la tecnología [Hunspell](http://hunspell.sourceforge.net/), que a su vez es la usada por las herramientas software más populares como LibreOffice, Apache OpenOffice, Mozilla Firefox y Mozilla Thunderbird, entre otros.
 
 ## Cómo usar los diccionarios correctores
-Afortunadamente la mayoría de nuestros usuarios no necesita realizar ninguna acción particular. Nuestro corrector ortográfico está disponible en las distribuciones oficiales de OpenOffice, LibreOffice, Mozilla Firefox y de todas las distribuciones Linux más populares. 
+Afortunadamente la mayoría de nuestros usuarios no necesita realizar ninguna acción particular. Nuestro corrector ortográfico está disponible en las distribuciones oficiales de LibreOffice, Apache OpenOffice, Mozilla Firefox y de todas las distribuciones Linux más populares.
 
 Si deseas utilizar la última versión del diccionario corrector, deberás clonar este repositorio y seguir las instrucciones sobre [cómo generar el diccionario corrector](../wiki/Generar-diccionario-corrector).
 
