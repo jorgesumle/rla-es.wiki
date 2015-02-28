@@ -5,9 +5,11 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 # Lista de pasos para publicar una versión del diccionario RLA-ES #
 
 * Se parte de una situación del diccionario en ortografia/palabras que se considera apta para publicar una nueva versión del diccionario.
-* Descargar la última lista de sinónimos en http://openthes-es.berlios.de/
+* Descargar la última lista de sinónimos en http://openthes-es.berlios.de/ (este paso está en suspenso porque el sitio web citado ha desaparecido).
 * Situar los archivos en sinonimos/palabras (o sinonimos, si no existe el directorio palabras).
 * Ejecutar el script PHP sinonimos/herramientas/checkThesaurus.php en el directorio donde están los archivos de sinónimos recién descargados y extraídos. Este proceso elimina algunas inconsistencias de los archivos generados en la página oficial.
+* Actualizar el número de versión y la fecha de descarga del fichero de sinónimos en los siguientes ficheros de la carpeta ortograf/docs: description.xml, package-description.txt, package-description_full.txt y README_base.txt.
+* Actualizar el fichero changelog.txt en la misma carpeta con los cambios producidos más relevantes.
 * Generar los OXT (OpenOffice.org versión 3) y ZIP (OO.org versión 2) de todas las variantes de idioma usando
 palabras/herramientas/make_dict.sh. (b2)
 * Subir los archivos generados al área de ficheros del proyecto RLA-ES (tenemos que probar las funcionalidades de GitHub.com para este punto).
