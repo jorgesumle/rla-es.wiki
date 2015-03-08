@@ -11,7 +11,7 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 * Actualizar el número de versión y la fecha de descarga del fichero de sinónimos en los siguientes ficheros de la carpeta ortograf/docs: description.xml, package-description.txt, package-description_full.txt y README_base.txt.
 * Actualizar el fichero changelog.txt en la misma carpeta con los cambios producidos más relevantes.
 * Generar los OXT (OpenOffice.org versión 3) y ZIP (OO.org versión 2) de todas las variantes de idioma usando
-palabras/herramientas/make_dict.sh. (b2)
+ortograf/herramientas/make_dict.sh.
 * Subir los archivos generados al área de ficheros del proyecto RLA-ES (tenemos que probar las funcionalidades de GitHub.com para este punto).
 * Escribir en la [lista de localización de LibreOffice.org](https://wiki.documentfoundation.org/Language/es) anunciando la disponibilidad de los archivos (mejor en inglés y con CC a Andreas Timar).
 * Escribir a la [lista L10n de OpenOffice.org](http://openoffice.apache.org/mailing-lists.html#localization-mailing-list-public) anunciando la disponibilidad de los archivos.
