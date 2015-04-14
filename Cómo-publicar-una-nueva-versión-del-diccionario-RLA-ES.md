@@ -4,23 +4,23 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 
 # Lista de pasos previos para publicar una versión del diccionario RLA-ES #
 
-* Se parte de una situación del diccionario en ortografia/palabras que se considera apta para publicar una nueva versión del diccionario.
+* Se parte de una situación del diccionario en `ortografia/palabras` que se considera apta para publicar una nueva versión del diccionario.
 * Descargar la última lista de sinónimos en http://openthes-es.berlios.de/ (este paso y los dos siguientes están en suspenso porque el sitio web citado ha desaparecido).
-* Situar los archivos en sinonimos/palabras (o sinonimos, si no existe el directorio palabras).
-* Ejecutar el script PHP sinonimos/herramientas/checkThesaurus.php en el directorio donde están los archivos de sinónimos recién descargados y extraídos. Este proceso elimina algunas inconsistencias de los archivos generados en la página oficial.
-* Actualizar el número de versión y la fecha de descarga del fichero de sinónimos en los siguientes ficheros de la carpeta ortograf/docs: description.xml, package-description.txt, package-description_full.txt y README_base.txt.
-* Actualizar el fichero changelog.txt en la misma carpeta con los cambios producidos más relevantes.
-* Una vez se esté seguro de que el repositorio está en el estado correcto para publicar la versión, hay que etiquetarla. La orden es `git tag vM.n.p`, donde `M` es el número de versión mayor y `n` el número de versión menor, siendo `p` un número de parcheo opcional (hasta ahora no lo hemos usado). Puede ejecutarse en este momento, o realizar antes el siguiente paso (generar uno o varios OXT) para probar los complementos; en este caso, hay que borrarlos antes de etiquetar la versión. No olvidar subir los cambios al repositorio master.
-* Generar los OXT (OpenOffice.org versión 3) y ZIP (OO.org versión 2) de todas las variantes de idioma usando
-ortograf/herramientas/make_dict.sh.
-* En la vista _Code_ del proyecto en GitHub, hacer clic en "<n> releases", en la barra superior que resume los commits, branches, releases y contributors.
-* Pulsar el botón Draft a new release.
+* Situar los archivos en `sinonimos/palabras` (o `sinonimos`, si no existe el directorio `palabras`).
+* Ejecutar el script PHP `sinonimos/herramientas/checkThesaurus.php` en el directorio donde están los archivos de sinónimos recién descargados y extraídos. Este proceso elimina algunas inconsistencias de los archivos generados en la página oficial.
+* Actualizar el número de versión y la fecha de descarga del fichero de sinónimos en los siguientes ficheros de la carpeta `ortograf/docs`: `description.xml`, `package-description.txt`, `package-description_full.txt` y `README_base.txt`.
+* Actualizar el fichero `changelog.txt` en la misma carpeta con los cambios producidos más relevantes.
+* Una vez se esté seguro de que el repositorio está en el estado correcto para publicar la versión, hay que etiquetarla. La orden es `git tag vM.n.p`, donde `M` es el número de versión mayor y `n` el número de versión menor, siendo `p` un número de parcheo opcional (hasta ahora no lo hemos usado). Puede ejecutarse en este momento, o realizar antes el siguiente paso (generar uno o varios OXT) para probar los complementos; de optar por la segunda oción, hay que borrarlos antes de etiquetar la versión. No olvidar subir los cambios al repositorio master.
+* Generar los OXT (OpenOffice.org versión 3) de todas las variantes de idioma usando
+`ortograf/herramientas/make_dict.sh -c -l es_CD`, donde `CD` es la variante regional, más `ANY` (la versión internacional).
+* En la vista __Code__ del proyecto en GitHub, hacer clic en __<n> releases__, en la barra superior que resume los _commits_, _branches_, _releases_ y _contributors_.
+* Pulsar el botón __Draft a new release__.
 * Si el repositorio en GitHub está actualizado con los últimos cambios, al comenzar a escribir el número de versión, debería aparecer la etiqueta que se ha añadido en el repositorio. Se elige o escribe.
 * Rellenar un título del tipo "Versión vM.n.p" y un texto con los últimos cambios.
 * En la parte inferior se pueden subir todos los archivos OXT. Es posible subir los archivos en varias tandas sucesivas.
-* Marcar la casilla "This is a pre-release" para permitir a otros miembros del proyecto probar los OXT antes de su publicación definitiva.
+* Marcar la casilla __This is a pre-release__ para permitir a otros miembros del proyecto probar los OXT antes de su publicación definitiva.
 * Guardar cambios.
-* Una vez probados los OXT, se puede editar la __release__ para desmarcar la casilla "This is a pre-release" y guardar los cambios.
+* Una vez probados los OXT, se puede editar la _release_ para desmarcar la casilla __This is a pre-release__ y guardar los cambios.
 
 # Pasos para subir la extensión a OpenOffice.org #
 
@@ -35,15 +35,15 @@ ortograf/herramientas/make_dict.sh.
 
 # Pasos para generar y subir la extensión a Mozilla Add-ons #
 
-Actualmente, solo sabemos con seguridad que se esté generando a partir del proyecto RLA-ES el XPI de la versión es-ES. Para generar una nueva versión del complemento hay que hacer lo siguiente:
+Actualmente, solo sabemos con seguridad que se esté generando a partir del proyecto RLA-ES el XPI de la [versión es-ES](https://addons.mozilla.org/es/firefox/addon/spanish-spain-dictionary/). Para generar una nueva versión del complemento hay que hacer lo siguiente:
 
-* Obtener el XPI de una versión anterior y descomprimirlo en un directorio, al que nos referiremos con el nombre xpi-es-CD.
-* Generar la extensión LibreOffice para la variante correspondiente desde el directorio del repositorio ortograf/herramientas, con la orden `./make-dict.sh -c -l es-CD`.
-* Eso generará en el mismo directorio el archivo es_CD.oxt.
-* Abrir es_CD.oxt con el gestor de archivadores (es un ZIP renombrado).
-* Extraer los archivos Changelog.txt, es_CD.aff y es_CD.dic y situarlos en xpi-es-CD/dictionaries/
+* Obtener el XPI de una versión anterior y descomprimirlo en un directorio, al que nos referiremos con el nombre `xpi-es-CD`.
+* Generar la extensión LibreOffice para la variante correspondiente desde el directorio del repositorio `ortograf/herramientas`, con la orden `./make-dict.sh -c -l es-CD`.
+* Eso generará en el mismo directorio el archivo `es_CD.oxt`.
+* Abrir `es_CD.oxt` con el gestor de archivadores (es un ZIP renombrado).
+* Extraer los archivos `Changelog.txt`, `es_CD.aff` y `es_CD.dic` y situarlos en `xpi-es-CD/dictionaries/`, sustituyendo el subrayado (`_`) por guion medio (`-`).
 * También hay que extraer los archivos de licencia y Leeme.
 * Si hay una compilación previa de la misma versión del XPI, eliminarla.
-* Editar install.js e install.rdf en xpi-es-CD para cambiar los números de versión y de compatibilidad. Para cualquier versión publicada de Firefox (p.e.: Firefox 38.0.1), el número de versión para Firefox de escritorio, Firefox para Android y Thunderbird que hay que indicar es el número de versión mayor incrementado en 2 y seguido de asterisco (p.e.: 40.*), con el fin de cubrir la versión del canal Aurora. Para SeaMonkey, que lleva un esquema de numeración retrasado en 3 respecto a Firefox, el número máximo es, por tanto, 1 menos que el número de Firefox (p.e.: 36.*) para cubrir la versión del canal Aurora.
-* Generar el XPI con la orden `zip -r ../spellcheck-es-ES-1.99.xpi *` ejecutada desde el directorio xpi-es-CD.
+* Editar `install.js` e `install.rdf` en `xpi-es-CD` para cambiar los números de versión y de compatibilidad. Para cualquier versión publicada de Firefox (p.e.: Firefox 38.0.1), el número de versión para Firefox de escritorio, Firefox para Android y Thunderbird que hay que indicar es el número de versión mayor incrementado en 2 y seguido de asterisco (p.e.: 40.*), con el fin de cubrir la versión del canal Aurora. Para SeaMonkey, que lleva un esquema de numeración retrasado en 3 respecto a Firefox, el número máximo es, por tanto, 1 menos que el número de Firefox (p.e.: 36.*) para cubrir la versión del canal Aurora.
+* Generar el XPI con la orden `zip -r ../spellcheck-es-ES-1.99.xpi *` ejecutada desde el directorio `xpi-es-CD`.
 * Conectarse al listado de envíos de [Mozilla Add-ons](https://addons.mozilla.org/es/developers/addons) para añadir la nueva versión.
