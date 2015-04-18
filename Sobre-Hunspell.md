@@ -6,7 +6,7 @@ Características principales:
 * El análisis morfológico.
 * Hunspell se basa en MySpell y trabaja también con los diccionarios MySpell.
 
-## Como funciona un diccionario Hunspell
+## Cómo funciona un diccionario Hunspell
 Un diccionario Hunspell funciona mediante 2 archivos. 
 * El archivo de diccionario (`*.dic`) que posee una lista de palabras, una por línea. 
 * El archivo de afijos (`*.aff`) que puede contener una gran cantidad de opciones.
@@ -27,7 +27,8 @@ abadengo/S
 abadernar/RED
 abadesa/S
 ```
-A excepción de los diccionarios personales, la primer línea del archivo de diccionario indica la cantidad total de palabras que se encuentran en el archivo.
+A excepción de los diccionarios personales, la primera línea del archivo de diccionario indica la cantidad total de palabras que se encuentran en el archivo.
+
 Cada palabra puede contener opcionalmente una barra `/` seguido de una o más banderas (_flags_) que representan afijos o atributos especiales.
 
 El archivo de afijos (`*.aff`) puede contener una gran cantidad de opciones. Dicho archivo puede tener una estructura similar a la siguiente:
