@@ -30,8 +30,8 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 # Pasos para subir la extensión a LibreOffice #
 
 * Subir los OXT al [catálogo de extensiones de LibreOffice](http://extensions.libreoffice.org/extension-center/spanish-dictionaries). El proceso es largo y puede llevar perfectamente unas tres horas, debido a la cantidad de metadatos que hay que cumplimentar. Se puede establecer un estado de publicación que permite dejar la nueva versión en estado borrador, alfa, beta o candidata final hasta que esté todo completo y correcto.
-* [Preparar un parche en Gerrit](https://wiki.documentfoundation.org/Development/gerrit) con la versión es_ANY.oxt. Necesitamos averiguar la URL del repositorio de diccionarios para poder clonarlo.
-* Escribir en la [lista de localización de LibreOffice.org](https://wiki.documentfoundation.org/Development/Dictionaries, "updating dictionaries") anunciando la disponibilidad del parche (en inglés y con CC a Andreas Timar). En la versión 0.8, hemos recibido la ayuda de Jacobo Aragunde para preparar el parche.
+* [Preparar un parche en Gerrit](https://wiki.documentfoundation.org/Development/gerrit) con la versión es_ANY.oxt. La URL, para poder clonar el repositorio de diccionarios, es `git clone git://gerrit.libreoffice.org/dictionaries`. El proceso es complejo y requiere cierta comprensión de Git.
+* Escribir en la [lista de localización de LibreOffice.org](https://wiki.documentfoundation.org/Development/Dictionaries, "updating dictionaries") anunciando la disponibilidad del parche (en inglés y con CC a Andreas Timar). En la versión 0.8, hemos recibido la ayuda de Jacobo Aragunde para [preparar el parche](https://gerrit.libreoffice.org/#/c/15285/).
 
 # Pasos para generar y subir la extensión a Mozilla Add-ons #
 
