@@ -23,11 +23,11 @@ Si has creado el registro, puedes ir un paso más allá y decirnos la categoría
 Puedes examinar la [estructura del proyecto](../wiki/Estructura-de-archivos-en-el-proyecto-RLA-ES) para entender cómo distribuimos las palabras por categorías, oficialidad y variante idiomática.
 
 ### Examinar los afijos y sugerir los que deben aplicarse a cada palabra
-El siguiente paso de implicación en el proyecto es proporcionar la entrada concreta que debe añadirse o modificarse en el fichero correspondiente del proyecto, incluyendo los afijos aplicables. En los registros ya solucionados pueden encontrarse ejemplos de cómo indicar los cambios que se deberían realizar.
+El siguiente paso de implicación en el proyecto es proporcionar la entrada concreta que debe añadirse o modificarse en el fichero correspondiente del proyecto, incluyendo los [afijos aplicables](https://github.com/sbosio/rla-es/wiki/A%C3%B1adir-afijos-a-una-palabra). En los registros ya solucionados pueden encontrarse ejemplos de cómo indicar los cambios que se deberían realizar.
 
-Un ejemplo (en un registro de Forja en RedIRIS, próximamente lo cambiaremos a uno de Github) es el [registro 682](https://forja.rediris.es/tracker/index.php?func=detail&aid=682&group_id=341&atid=1240). Para cada palabra, deberías seguir estos pasos:
+Un ejemplo es el [registro 6](https://github.com/sbosio/rla-es/issues/6). Para cada palabra, deberías seguir estos pasos:
 
-1. Identificar si la palabra se considera válida por el [diccionario de la RAE](http://lema.rae.es/drae/) o no.
+1. Identificar si la palabra se considera válida por el [diccionario de la RAE](http://dle.rae.es/) o no.
 1. Mirar si el término puede ser derivado de otro. Por ejemplo, _actualización_ es un nombre, pero puede derivarse del verbo _actualizar_.
 1. Buscar el término, una vez elegido éste, entre todos los archivos que componen el diccionario (ver más abajo Estructura de archivos), teniendo en cuenta los criterios de guardado indicados al principio. En Linux, desde el directorio palabras, se puede usar grep para ver si existe la palabra:
 
