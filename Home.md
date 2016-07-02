@@ -17,6 +17,13 @@ Lo más fácil es informando las palabras que faltan u otros errores que encuent
 
 Para informarnos de las palabras que faltan, tienes que poseer una cuenta en GitHub y crear un registro (un _issue_ en la terminología de la mayoría de los gestores de proyectos de código abierto) indicando el problema.
 
+#### Criterios usados para admitir palabras
+No todas las palabras pueden incluirse en el corrector ortográfico, como es lógico. En general, se añaden todas las palabras admitidas por el Diccionario de la Lengua Española de la RAE. Si la definición establece que su uso está limitado a algunas localizaciones, la palabra se añadirá solo en ellas.
+
+¿Y si la palabra no está admitida por la RAE? Algunas palabras pueden no estar incluidas en el diccionario, pero ser derivaciones usuales de palabras que sí lo están, como por ejemplo, _concéntricamente_. En estos casos puede que las añadamos sin más, en la categoría noRAE.
+
+En otras ocasiones pueden ser derivaciones bien formadas, pero con un uso muy limitado. En ese caso nos apoyamos en los resultados de otras fuentes normativas, como el [CORPES XXI](http://web.frl.es/CORPES/view/inicioExterno.view) y el [CDH](http://web.frl.es/CNDHE/view/inicioExterno.view). Aún no hemos determinado un valor umbral de frecuencia normalizada para decidir si se añade o no una palabra; recientemente, hemos descartado palabras con frecuencias normalizadas en el CORPES XXI de 0,20 apariciones por millón.
+
 ### Sugerir la categoría de la palabra que falta
 Si has creado el registro, puedes ir un paso más allá y decirnos la categoría de la palabra (nombre, adjetivo, verbo, etc.), si está admitida por la RAE y si es específica de alguna variante idiomática.
 
