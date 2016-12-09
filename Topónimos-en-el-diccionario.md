@@ -26,3 +26,7 @@ Trinidad   # Trinidad y Tobago
 Tobago     # Trinidad y Tobago
 ...
 ```
+
+## Fuentes
+
+* Discusión en el [_issue_ #38](https://github.com/sbosio/rla-es/issues/38)
