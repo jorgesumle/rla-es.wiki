@@ -11,9 +11,10 @@ Pueden haber varios archivos de topónimos a efectos de organizarlos, por ejempl
 
 ## Reglas
 
-Los lemas deben estar ordenados alfabéticamente.
+**Los lemas deben estar ordenados alfabéticamente**.
+En caso de que se disponga de un archivo con los lemas desordenados, se puede ordenar fácilmente con el comando `sort -u < archivo_de_entrada_desordenado.txt > archivo_de_salida_ordenado.txt` donde la opción `-u` (unique) filtra duplicados si los hubiera.
 
-Los nombres compuestos se deben descomponer en sus lemas básicos (uno por línea).
+**Los nombres compuestos se deben descomponer en sus lemas básicos (uno por línea)**.
 Los lemas comunes ya existentes, como el conector 'y', o la contracción 'del', e incluso 'Ciudad' se podría eliminar, ya que existe como nombre femenino y siempre se va a validar, aunque convendría dejarlo si se otorga un valor sintáctico distinto por formar parte de un nombre propio compuesto.
 
 Por ejemplo, para añadir "Trinidad y Tobago" se deben añadir los temas "Trinidad" y "Tobago" por separado, eliminando el conector "y".
