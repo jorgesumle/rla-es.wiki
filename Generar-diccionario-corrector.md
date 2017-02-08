@@ -26,7 +26,7 @@ La localización ```es_ES``` indica que se va a generar el diccionario en españ
 
 Una vez finalizada la ejecución del script se habrá creado el archivo ```es_ES.oxt```. Debes descomprimir este archivo (puedes usar el programa unzip) y crea el archivo de diccionario para Vim ejecutando ```:mkspell es es_ES``` dentro de Vim, debes estar en el mismo directorio donde se extrajo el archivo ```es_ES.oxt```.
 
-Finalmente, mueve el archivo ```es.utf-8.spl``` generado al directorio ```$HOME/.vim/spell``` o al directorio ```spell``` de Vim. En mi ordenador está en ```/usr/vim/vim74/spell```, pero la ruta puede variar dependiendo del sistema operativo.
+Finalmente, mueve el archivo ```es.utf-8.spl``` generado al directorio ```$HOME/.vim/spell``` o al directorio ```spell``` de Vim. En mi ordenador está en ```/usr/share/vim/vim74/spell```, pero la ruta puede variar dependiendo del sistema operativo.
 
 Para comprobar que se ha instalado correctamente, abre Vim de nuevo y ejecuta 
 ```:set spell spelllang=es```. A continuación, escribe algún texto en español
